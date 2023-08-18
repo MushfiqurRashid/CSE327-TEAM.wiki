@@ -4,6 +4,7 @@ Start Time: 2:10 pm
 End Time: 3:30 pm
 
 = Decisions
+=======
 
 * We decided to use HTML, CSS, JavaScript, MySql, PHP 
 * Bootstrap is selected for Framework.
