@@ -3,12 +3,12 @@ Attendees: Md. Mushfiqur Rashid Marmo(MRM), Saife Bhuyain(SB), Sajan Kumer Sarke
 Start Time: 2:10 pm
 End Time: 3:30 pm
 
-== Decisions
-=========
+= Decisions
+
 * We decided to use HTML, CSS, JavaScript, MySql, PHP 
 * Bootstrap is selected for Framework.
 
-== Actions
+= Actions
 =======
 
 * Created Trello board. 
