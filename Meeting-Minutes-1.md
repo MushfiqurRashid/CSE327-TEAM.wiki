@@ -1,7 +1,7 @@
-* Date/Location: 18-August-2023, Google Meet
-* Attendees: Md. Mushfiqur Rashid Marmo(MRM), Saife Bhuyain(SB), Sajan Kumer Sarker(SKS), Jayonti Sarker(JS) 
-* Start Time: 2:10 pm
-* End Time: 3:30 pm
+* **Date/Location:** 18-August-2023, Google Meet
+* **Attendees:** Md. Mushfiqur Rashid Marmo(MRM), Saife Bhuyain(SB), Sajan Kumer Sarker(SKS), Jayonti Sarker(JS) 
+* **Start Time:** 2:10 pm
+* **End Time:** 3:30 pm
 
 = Decisions
 =======
