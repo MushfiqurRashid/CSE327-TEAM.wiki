@@ -1,4 +1,4 @@
-# Date/Location: 05-Aug-2020, Discord
+# Date/Location: 18-Aug-2023, Google Meet
 
 Information Updates/Reminders
 =============================
