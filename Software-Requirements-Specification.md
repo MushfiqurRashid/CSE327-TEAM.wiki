@@ -1139,3 +1139,7 @@ Error Handling:
 Safety Requirements: 
 •	User-generated content should be screened to prevent the sharing of harmful, inappropriate, or offensive material.
 •	Any interactive elements, such as quizzes or simulations, should be designed in a way that prevents user harm or misinformation.
+
+# Appendix A
+## Glossary
+SRS: A software requirements specification(SRS) is a description of a software system to be developed. The software requirements specificaitons lays out functional and non-functional requirements and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
