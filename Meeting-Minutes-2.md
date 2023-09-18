@@ -21,10 +21,10 @@ Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman
 
 Action | Allocate team member’s | Draft deadline | Final deadline
 -- | -- | -- | --
-Use case diagram | JS | 18/09/2023 | 20/09/2023
-Use case details | SB, MRM | 18/09/2023 | 20/09/2023
-Class diagram | SKS | 18/09/2023 | 20/09/2023
-Sequence diagram | SB,MRM,JS,SKS |   | 20/09/2023
+Use case diagram | JS | 20/09/2023 | 24/09/2023
+Use case details | SB, MRM | 20/09/2023 | 24/09/2023
+Class diagram | SKS | 20/09/2023 | 24/09/2023
+Sequence diagram | SB,MRM,JS,SKS |   | 24/09/2023
 
 
 
