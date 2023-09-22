@@ -1,0 +1,86 @@
+* Title: Registration and login
+** Actor: Admin, Teacher, Student
+Scenario:
+1.	Actors will land on the system registration page and they’ll fill out forms**** with details (Username, Password, Name, Email, Role) or if registered they can login using their Email and Password.
+2.	Users can view the login page.
+3.	After registration, users need to log in with that personal email and password.
+4.	If id & password is correct, actors get access to their dashboard
+Precondition:
+1.	The system is working.
+2.	Actors have a device with internet.
+3.	Admin has access to the whole system.
+Postcondition:
+1.	Actors have accounts.
+2.	They can log in and use the system. 
+Exception:
+1.	If the login info is wrong, actors can't access and are told to try again.
+2.	If registration info is wrong, actors are told to fix it.
+3.	If the system is down, actors can't register or log in.
+4.	Too many server requests are not controllable for the server.
+
+
+ 
+* Title: Course Enrollment 
+** Actor: Admin, Instructor, Student
+Scenario:
+1.	The actors logs into the system.
+2.	The actors navigates to the course enrollment section.
+3.	The Student searches for available courses.
+4.	The Student selects the desired course(s) and confirms enrollment.
+5.	The Student receives a confirmation of enrollment.
+6.	The admin takes care of the enrollment of both Student and Instructor assigning.
+Precondition:
+1.	The system is running.
+2.	Actors have access to the system.
+3.	Courses and student records are up-to-date.
+Postcondition:
+1.	Students are enrolled in the selected courses.
+2.	Course availability is updated.
+3.	Enrollment records are updated for both the student and the course.
+4.	Confirmation messages are sent to the relevant parties.
+Exception:
+1.	The Admin logs into the system
+2.	If a course has reached its maximum capacity, enrollment is denied.
+3.	If a student does not meet the prerequisites, enrollment is denied.
+4.	If there are technical issues or system downtime, enrollment may be temporarily unavailable.
+5.	If Admins lack proper authorization, they cannot enroll students.
+
+ 
+* Title: Course Integration
+** Actor: Admin, Instructor
+Scenario:
+1.	Admin or Instructor accesses the system's integration feature.
+2.	They select the course they want to integrate.
+3.	Admin or Instructor provides necessary integration details, such as API keys or LMS credentials.
+4.	The system validates the integration information. If the information is valid, the course is successfully integrated.
+5.	Admin or Instructor receives a confirmation message.	
+Precondition:
+1.	The system is operational.
+2.	Actors have access to the course they want to integrate.
+3.	Admin has administrative privileges
+Postcondition:
+1.	The selected course is integrated with the chosen method.
+2.	Data can be shared between the course and the integrated system (e.g., Learning Management System).
+Exception:
+•	If the integration details are incorrect or incomplete, the system displays an error message and prompts the user to correct them.
+•	In case of technical issues or system downtime, the integration process may fail, and actors are notified to try again later.
+ 
+* Title: Discussion Forum
+** Actor: Student, Instructor
+Scenario:
+1.	Student or Instructor logs into the forum.
+2.	They browse the available discussion topics.
+3.	They can view existing posts and comments.
+4.	They write a new post or comment on an existing one.
+5.	The system saves their contribution to the discussion.
+Precondition:
+1.	The forum is accessible and operational.
+2.	Students and Instructors have user accounts.
+3.	Discussion topics are available for selection.
+Postcondition:
+1.	Student or Instructor's post/comment is added to the discussion.
+2.	Others can view and respond to their contribution.
+3.	The discussion remains accessible for future participation.
+Exception:
+1.	If the forum is temporarily down, users cannot access or participate in discussions.
+2.	In case of inappropriate content, the system may remove or flag posts/comments, and the user may be warned or banned as necessary.
