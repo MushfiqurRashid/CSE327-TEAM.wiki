@@ -54,7 +54,7 @@ style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp
 
 Action | Allocate Member’s | Deadline
 -- | -- | --
-ER Diagram | SKS, MRM, SB, JS | 30-9-2023
+Schema Diagram | SKS, MRM, SB, JS | 30-9-2023
 UI Draft “Home” | SKS | 24-9-2023
 UI Draft “Login & Registration” | SKS | 24-9-2023
 UI Draft “Course Enrollment” | SKS | 24-9-2023
