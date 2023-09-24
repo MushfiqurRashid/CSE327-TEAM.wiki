@@ -25,7 +25,7 @@ style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
 Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>End Time:&nbsp;11.00 pm<o:p></o:p></p>
 
-<h1>Decisions Needed:<o:p></o:p></h1>
+<h1>Decisions :<o:p></o:p></h1>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
@@ -38,11 +38,11 @@ color:#2D3B45;background:white'><o:p></o:p></span></p>
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
 Symbol;color:#2D3B45;font-weight:normal;mso-bidi-font-weight:bold'><span
 style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span></strong><![endif]>We’ll draw the UI draft by hand Drawn. <strong><span
+</span></span></span></strong><![endif]>We’ll design the UI draft by Figma. <strong><span
 style='font-family:"Lato",sans-serif;mso-bidi-font-family:"Times New Roman";
 mso-bidi-theme-font:minor-bidi;color:#2D3B45;background:white'><o:p></o:p></span></strong></p>
 
-<h1><span class=Heading1Char>General Items:<o:p></o:p></span></h1>
+<h1><span class=Heading1Char>Actions<o:p></o:p></span></h1>
 
 <p class=MsoListParagraph style='text-indent:-.25in;mso-list:l2 level1 lfo3;
 tab-stops:3.75in'><![if !supportLists]><span style='font-family:Symbol;
