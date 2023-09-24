@@ -62,8 +62,8 @@ UI Draft “Course Integration” | SB | 24-9-2023
 UI Draft “Discussion Forum” | SB | 24-9-2023
 UI Draft “Add to cart” | MRM | 24-9-2023
 UI Draft “Purchasing Course” | MRM | 24-9-2023
-UI Draft “Teacher Dashboard” | SKS, SB | 24-9-2023
-UI Draft “Admin Dashboard” | JS, MRM | 24-9-2023
+UI Draft “Admin Dashboard” | SKS, SB | 24-9-2023
+UI Draft “Teacher Dashboard” | JS, MRM | 24-9-2023
 UI Draft “Student Dashboard” | JS | 24-9-2023
 UI Draft “Quiz & Assesment” | JS | 24-9-2023
 
