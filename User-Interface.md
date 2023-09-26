@@ -12,3 +12,12 @@
 
 ### Admin dashboard
 ![Admin Dashboard](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/260e2682-3af3-491e-ba10-36dfd622c274)
+
+### Course Integration
+![3](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/142579444/404997eb-6117-4cd1-b8c8-ea19beaa0bac)
+![4](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/142579444/f526cd62-656c-459c-a3d3-d10476770c1d)
+
+### Discussion Forum
+![1](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/142579444/fe55bd2a-c200-4118-9104-671828daf74c)
+![2](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/142579444/99716eb2-bd43-41d6-a9ea-34dea515b59d)
+
