@@ -84,3 +84,22 @@ Postcondition:
 Exception:
 1.	If the forum is temporarily down, users cannot access or participate in discussions.
 2.	In case of inappropriate content, the system may remove or flag posts/comments, and the user may be warned or banned as necessary.
+
+* Title: Admin Dashboard/ Access
+** Actor: Admin
+Scenario: 
+1.	Admin will open the website & try to login with the admin account. 
+2.	After login with the admin account system will take him into Admin Dashboard.
+3.	He has all access that he can saw how many student & instructors are created account in the site.
+4.	He can view how many courses are uploaded on the website. 
+Precondition: 
+1.	The system is working
+2.	Admin has a device with internet connection.
+3.	Admin has an account.
+Postcondition:
+1.	Admin will get access whole access.
+2.	Admin can manage courses and other users’ data.
+Exception:
+1.	If the account id or pass is wrong, the actor can’t get access.
+2.	If the system is down, admin can’t login.
+
