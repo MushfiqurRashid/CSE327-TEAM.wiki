@@ -213,9 +213,9 @@ So that I can choose which one fits me the best.
 Acceptance Criteria: 
 1.	Create a new route and template for payments.
 2.	Create a form that allows the user to enter billing info.
-3.	On submit, the order id status changes to purchased.
+3.	On submitting, the order id status changes to purchased.
 
-Function-6: Student Dashboard
+Function-7: Student Dashboard
 As a user/student
 I want to assess my understanding of course materials through quizzes and assignments
 So that, I can gauge my progress and reinforce my learning. 
@@ -229,14 +229,26 @@ Acceptance Criteria:
 7.	I should be notified of upcoming assignment deadlines on my student dashboard.
 8.	After submitting assignments, I should receive confirmation that they have been successfully submitted.
 
-Function-6: Instructor Dashboard
+Function-8: Instructor Dashboard
 As a user/Instructor  
 I want a comprehensive teacher dashboard that enables me to manage courses, interact with students, and monitor progress
 So that, I can create engaging and effective learning experiences.
 Acceptance Criteria: 
 1.	Create a new route and template for payments.
 2.	Create a form that allows the user to enter billing info.
-3.	On submit, the order id status changes to purchased.
+3.	On submitting, the order id status changes to purchased.
+
+Function-9: Admin Dashboard 
+As an admin 
+I want to login to the system and get access to the admin dashboard. 
+So that I can manage user information, I can view recent activity and see how many students or instructors have created accounts in the system. 
+
+Acceptance Criteria:
+1.	After successful login, the system shall redirect the admin to the admin dashboard.
+2.	The admin dashboard shall provide options to manage user information, view recent activity, and access user statistics.
+3.	The admin dashboard shall display relevant and up-to-date information.
+
+
 
 
 
