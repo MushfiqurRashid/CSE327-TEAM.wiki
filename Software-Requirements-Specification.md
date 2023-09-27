@@ -215,7 +215,7 @@ Acceptance Criteria:
 2.	Create a form that allows the user to enter billing info.
 3.	On submitting, the order id status changes to purchased.
 
-Function-7: Student Dashboard
+Function-7: Quiz & Assessment
 As a user/student
 I want to assess my understanding of course materials through quizzes and assignments
 So that, I can gauge my progress and reinforce my learning. 
@@ -238,11 +238,19 @@ Acceptance Criteria:
 2.	Create a form that allows the user to enter billing info.
 3.	On submitting, the order id status changes to purchased.
 
-Function-9: Admin Dashboard 
+Function-9: Student Dashboard
+As a student
+I want to login to the system and get access to student dashboard.
+So that I can access my enrolled courses & learned from that.
+Acceptance Criteria:
+1.	After login the system will take him to home page and they can access their dashboard from their.
+2.	Students dashboard have all the course list a student will enrolled.
+3.	They can view their learning level or how much they compleate a enrolled course.
+
+Function-10: Admin Dashboard 
 As an admin 
 I want to login to the system and get access to the admin dashboard. 
 So that I can manage user information, I can view recent activity and see how many students or instructors have created accounts in the system. 
-
 Acceptance Criteria:
 1.	After successful login, the system shall redirect the admin to the admin dashboard.
 2.	The admin dashboard shall provide options to manage user information, view recent activity, and access user statistics.
