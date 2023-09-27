@@ -103,3 +103,21 @@ Exception:
 1.	If the account id or pass is wrong, the actor can’t get access.
 2.	If the system is down, admin can’t login.
 
+* Title: Student Dashboard/ Access
+** Actor: Student
+Scenario:
+1.	Student will open the website & login with their account.
+2.	Student will get the dashboard option from homepage.
+3.	They have access to Enroll their courses into their Dashboard.
+4.	They can view their enrolled courses in their dashboard and learn from it.
+Precondition:
+1.	The system is running.
+2.	They have an account.
+3.	They have a device with internet connection.
+Postcondition:
+1.	Student will get the access for Student dashboard.
+2.	They can learn from their enrolled courses.
+Exception:
+1.	If id or password is incorrect, they will get an alert.
+2.	If system is down, they can’t get access to the website.
+
