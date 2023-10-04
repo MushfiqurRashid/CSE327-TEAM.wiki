@@ -203,8 +203,8 @@ Precondition:
 	Admin has administrative access to the system.
 
 Post condition:
-	Teachers can create, manage, assign, and grade Quizzes.
-	Students can access and complete assigned Quizzes.
+	* Teachers can create, manage, assign, and grade Quizzes.
+     * 	Students can access and complete assigned Quizzes.
 
 
 
