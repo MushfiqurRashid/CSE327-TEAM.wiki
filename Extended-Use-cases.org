@@ -121,8 +121,9 @@ Exception:
 1.	If id or password is incorrect, they will get an alert.
 2.	If system is down, they can’t get access to the website.
 
+
 Title: Teacher Dashboard 
-Actor: Teacher, Admin
+ Actor: Teacher, Admin
 Scenario:
 1.	Accessing Teacher Dashboard:
 	Teacher navigates to the system's Teacher Dashboard.
@@ -147,17 +148,64 @@ Scenario:
 	The Teacher selects an assignment from the list of created assignments.
 	The system allows the Teacher to assign the assignment to specific students or classes within the selected course.
 	The Teacher sets a due date and any additional instructions.
+
 Exception:
 	If login credentials are incorrect, the system displays an error message.
 	If there are issues with saving assignment data, the system notifies the Teacher to retry or contact support.
 	If the system experiences downtime, Teachers and Admin cannot access the system.
 	If server requests exceed the system's capacity, the system may respond with an error message and ask users to try again later.
+
 Precondition:
 	The system is operational and accessible over the internet.
 	Actors (Teachers and Admin) have devices with internet connectivity.
 	Admin has administrative access to the system.
+
 Postcondition:
 	Teachers can log in, view courses, create, manage, and assign assignments.
 	Assignments are accessible to students based on the Teacher's assignments.
+
+
+
+Title: Quiz & Assessment
+Actors: Teacher, Student, Admin
+Scenario:
+1.	Create Quiz:
+	Teacher logs in and accesses the Quiz creation feature.
+	Teacher provides Quiz details (Title, Description, Time Limit).
+	Teacher adds questions and answer choices.
+	Teacher saves the Quiz.
+2.	Manage Quizzes:
+	Teacher views a list of created Quizzes.
+	Teacher can edit, delete, or view statistics for a Quiz.
+	If editing, Teacher can modify Quiz details or questions.
+3.	Assign Quiz to Students:
+	Teacher selects a Quiz to assign.
+	Teacher specifies recipients (students or classes) and sets a due date.
+4.	Take Quiz:
+	Student logs in and sees assigned Quizzes on their dashboard.
+	Student selects a Quiz and answers questions within the time limit.
+	Student submits the Quiz.
+5.	Grade Quiz:
+	Teacher reviews and grades submitted Quizzes.
+	Teacher can view individual student responses.
+	Teacher assigns scores based on correct answers.
+	System calculates and records scores.
+
+Exception:
+	If login credentials are incorrect, the system displays an error message.
+	If there are issues with saving Quiz data, the system notifies the Teacher to retry or contact support.
+	If the system experiences downtime, Teachers and Students cannot access the system.
+	If server requests exceed the system's capacity, the system may respond with an error message and ask users to try again later.
+
+Precondition:
+	The system is operational and accessible over the internet.
+	Actors (Teachers and Students) have devices with internet connectivity.
+	Admin has administrative access to the system.
+
+Post condition:
+	Teachers can create, manage, assign, and grade Quizzes.
+	Students can access and complete assigned Quizzes.
+
+
 
 
