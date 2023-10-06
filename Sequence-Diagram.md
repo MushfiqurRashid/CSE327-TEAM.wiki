@@ -3,3 +3,6 @@
 
 ## Teacher Dashboard
 ![1](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/69365504/4459c3c7-b0f7-4da9-ad5e-f48001626631)
+
+## Discussion Forum
+![Sequence diagram ](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/142579444/3b2e625e-cf8b-4406-a9a5-ef69d41c0c1d)
