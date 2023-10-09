@@ -6,3 +6,6 @@
 
 ## Discussion Forum
 ![Sequence diagram ](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/142579444/3b2e625e-cf8b-4406-a9a5-ef69d41c0c1d)
+
+## Add to Cart
+![Sequence diagram Mormo ](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/68941755/7cda4f65-64af-4b31-ba01-a139cc35a220)
