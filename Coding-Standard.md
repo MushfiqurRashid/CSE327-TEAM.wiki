@@ -1,5 +1,5 @@
 # Introduction: 
-Coding standards help ensure that code is consistent, readable, and maintainable across a project. We all are able to understand the code what we will doing individually. A coding standard serves as a guideline for the entire team to follow in order to understand the code. 
+Coding standards help ensure that code is consistent, readable, and maintainable across a project. We will follow the PHP coding standards so that we all are able to understand the code while we will doing individually. A coding standard serves as a guideline for the entire team to follow in order to understand the code. 
 
 # Naming Conventions: 
 ### 1.	Variable name: 
