@@ -30,7 +30,7 @@ Symbol'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman
 <p class=MsoListParagraphCxSpFirst style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
 style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
 Symbol;color:#2D3B45'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>We’ve decided to follow The Layered Architecture
+</span></span></span><![endif]>We’ve decided to follow The Model-View-Controller (MVC) Architecture
 Design pattern for our project. <span style='font-family:"Lato",sans-serif;
 color:#2D3B45;background:white'><o:p></o:p></span></p>
 
