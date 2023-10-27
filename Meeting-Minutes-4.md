@@ -1198,8 +1198,6 @@ UI Draft “Course Integration” | SB | 29-10-2023
 UI Draft “Discussion Forum” | SB | 29-10-2023
 UI Draft “Add to cart” | MRM | 29-10-2023
 UI Draft “Purchasing Course” | MRM | 29-10-2023
-UI Draft “Admin Dashboard” | SKS, SB | 29-10-2023
-UI Draft “Teacher Dashboard” | JS, MRM | 29-10-2023
 UI Draft “Student Dashboard” | JS | 29-10-2023
 UI Draft “Quiz & Assessment” | JS | 29-10-2023
 
