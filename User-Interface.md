@@ -7,8 +7,9 @@
 ### Signup
 ![Signup](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/f5528f62-2b54-4961-a7a8-d8edc8f33422)
 
-### Enrolled course
-![enrolled](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/42defb59-20eb-4b34-b6ef-b48982470287)
+### Course Enrollment Process
+![Course Enrollment](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/3748c6dd-ec7a-4a31-8aff-de29c3140c5b)
+
 
 ### Admin dashboard
 ![Admin Dashboard](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/260e2682-3af3-491e-ba10-36dfd622c274)
