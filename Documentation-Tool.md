@@ -16,5 +16,9 @@ For more details visit this link: https://github.com/phpDocumentor/phpDocumentor
 ![1](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/c8679fc7-49c1-40f0-90f1-ddabe911d747)
 
 ## Output: 
+### Comment Documentation
 
 ![2](https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/90df1ea4-0258-4460-8d62-be4dca9eed76)
+
+### HTML Documentation
+<img width="1118" alt="screenshot" src="https://github.com/MushfiqurRashid/CSE327-TEAM/assets/91801349/7acdc890-adc0-4c1f-b9df-a0e1e70da6ec">
